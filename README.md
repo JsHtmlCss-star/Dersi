@@ -1,0 +1,2 @@
+# Dersi
+Dərs həll eleyir
